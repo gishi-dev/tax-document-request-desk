@@ -1,0 +1,12 @@
+{
+  "name": "tax-document-request-desk",
+  "version": "1.0.0",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check app.js && node --check records.js"
+  },
+  "dependencies": {}
+}
